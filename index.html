@@ -14,9 +14,9 @@
 </head>
 <body>
 
-<!-- ============ TOPO EM CAIXA ============ -->
+<!-- ============ TOPO ============ -->
 <header class="bar">
-  <div class="bar-box frame">
+  <div class="bar-in">
     <a href="#inicio" class="brand" aria-label="Santé Corps Fisio e Pilates, início">
       <svg viewBox="0 0 230 50" class="brand-svg" aria-hidden="true">
         <path d="M10 9c9 9 9 23 0 32M24 9c-9 9-9 23 0 32" class="brand-mark"/>
@@ -30,7 +30,7 @@
       <a href="#primeira-visita">Primeira visita</a>
       <a href="#gestantes">Gestantes</a>
       <a href="#contato">Contato</a>
-      <button class="btn btn-gold btn-sm js-open-form" type="button">Agendar avaliação</button>
+      <button class="btn btn-ink btn-sm js-open-form" type="button">Agendar avaliação</button>
     </nav>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span class="sr">Abrir menu</span></button>
   </div>
@@ -38,48 +38,40 @@
 
 <main>
 
-<!-- ============ HERO BENTO ============ -->
+<!-- ============ HERO ============ -->
 <section class="wrap hero" id="inicio">
-  <div class="bento bento--hero">
-    <article class="box box--dark frame b-intro">
-      <h1>Pilates e fisioterapia com o cuidado de um ateliê.</h1>
-      <p class="lead">Aulas presenciais em aparelhos, fisioterapia e RPG na Asa Norte. Turmas reduzidas e um fisioterapeuta olhando para cada movimento seu.</p>
-      <div class="flap-wrap">
-        <p class="flap-label">Cuidado para</p>
-        <div class="flap" aria-live="polite" aria-atomic="true"></div>
+  <div class="hero-copy">
+    <h1>Pilates e fisioterapia com o cuidado de um ateliê.</h1>
+    <p class="lead">Aulas presenciais em aparelhos, fisioterapia e RPG na Asa Norte. Turmas reduzidas e um fisioterapeuta olhando para cada movimento seu.</p>
+    <div class="flap-wrap">
+      <p class="flap-label">Cuidado para</p>
+      <div class="flap" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="row-ctas">
+      <button class="btn btn-gold js-open-form" type="button">Agendar pelo WhatsApp</button>
+      <a class="btn btn-line" href="#cuidados">Ver cuidados</a>
+    </div>
+    <div class="hero-meta">
+      <div class="hm">
+        <p class="hm-n">5,0 <span class="stars" aria-hidden="true">★★★★★</span></p>
+        <p class="hm-t">132 avaliações no Google</p>
       </div>
-      <div class="row-ctas">
-        <button class="btn btn-gold js-open-form" type="button">Agendar pelo WhatsApp</button>
-        <a class="btn btn-ghost" href="#cuidados">Ver cuidados</a>
+      <div class="hm">
+        <p class="hm-n">CLN 309, Loja 26</p>
+        <p class="hm-t">Asa Norte · <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Sant%C3%A9%20Corps%20Fisio%20e%20Pilates%20CLN%20309%20Asa%20Norte" target="_blank" rel="noopener">Como chegar</a></p>
       </div>
-    </article>
-
-    <figure class="box box--img b-photo">
-      <img src="assets/img/hero.jpg" alt="Aluna em prancha lateral sobre o Reformer" fetchpriority="high">
-    </figure>
-
-    <article class="box box--gold b-rating">
-      <p class="rating-n">5,0</p>
-      <p class="stars" aria-hidden="true">★★★★★</p>
-      <p class="rating-t">132 avaliações no Google</p>
-    </article>
-
-    <article class="box box--ivory b-where">
-      <p class="where-t">CLN 309, Loja 26</p>
-      <p class="where-s">Asa Norte, Brasília</p>
-      <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Sant%C3%A9%20Corps%20Fisio%20e%20Pilates%20CLN%20309%20Asa%20Norte" target="_blank" rel="noopener">Como chegar</a>
-    </article>
-
-    <article class="box box--dark frame b-strip">
-      <div class="strip">
-        <img src="assets/img/pilates.jpg" alt="" class="on">
-        <img src="assets/img/ombro.jpg" alt="">
-        <img src="assets/img/gestante.jpg" alt="">
-        <img src="assets/img/rpg.jpg" alt="">
-      </div>
-      <p class="strip-t"><span class="strip-cap">Pilates em aparelhos</span><span class="strip-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span></p>
-    </article>
+    </div>
   </div>
+  <figure class="hero-media">
+    <div class="strip">
+      <img src="assets/img/hero.jpg" alt="Aluna em prancha lateral sobre o Reformer" class="on" fetchpriority="high">
+      <img src="assets/img/pilates.jpg" alt="">
+      <img src="assets/img/ombro.jpg" alt="">
+      <img src="assets/img/gestante.jpg" alt="">
+      <img src="assets/img/rpg.jpg" alt="">
+    </div>
+    <figcaption class="strip-t"><span class="strip-cap">Pilates em aparelhos</span><span class="strip-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span></figcaption>
+  </figure>
 </section>
 
 <!-- ============ CUIDADOS: CARTÕES QUE VIRAM ============ -->
@@ -92,46 +84,46 @@
     <div class="flip c-big" data-svc="Pilates em aparelhos">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/pilates.jpg" alt="" loading="lazy"><span class="f-name">Pilates em aparelhos</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Pilates em aparelhos</span><span class="b-text">Reformer, Cadillac, Chair e Barrel em turmas reduzidas. Força, postura e controle do movimento, com a carga ajustada ao que o seu corpo aceita no dia.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Pilates em aparelhos</span><span class="b-text">Reformer, Cadillac, Chair e Barrel em turmas reduzidas. Força, postura e controle do movimento, com a carga ajustada ao que o seu corpo aceita no dia.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip" data-svc="Fisioterapia ortopédica">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/fisioterapia.jpg" alt="" loading="lazy"><span class="f-name">Fisioterapia ortopédica</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Fisioterapia ortopédica</span><span class="b-text">Dores e lesões de coluna, ombro, joelho e quadril, com terapia manual e exercício terapêutico.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Fisioterapia ortopédica</span><span class="b-text">Dores e lesões de coluna, ombro, joelho e quadril, com terapia manual e exercício terapêutico.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip" data-svc="RPG">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/rpg.jpg" alt="" loading="lazy"><span class="f-name">RPG</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">RPG</span><span class="b-text">Reeducação Postural Global. Posturas mantidas que tratam a causa postural da dor no pescoço e na lombar.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">RPG</span><span class="b-text">Reeducação Postural Global. Posturas mantidas que tratam a causa postural da dor no pescoço e na lombar.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip" data-svc="Reabilitação pós-operatória">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/ombro.jpg" alt="" loading="lazy"><span class="f-name">Pós-operatório</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Pós-operatório</span><span class="b-text">Reabilitação em fases para ombro, joelho e coluna, alinhada com o seu cirurgião, até a volta à rotina.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Pós-operatório</span><span class="b-text">Reabilitação em fases para ombro, joelho e coluna, alinhada com o seu cirurgião, até a volta à rotina.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip" data-svc="Pilates para gestantes">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/gestante.jpg" alt="" loading="lazy"><span class="f-name">Gestantes</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Pilates para gestantes</span><span class="b-text">Exercícios adaptados a cada trimestre, com liberação do obstetra, e retorno seguro no pós-parto.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Pilates para gestantes</span><span class="b-text">Exercícios adaptados a cada trimestre, com liberação do obstetra, e retorno seguro no pós-parto.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip c-wide" data-svc="Fisioterapia esportiva">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/esportiva.jpg" alt="" loading="lazy"><span class="f-name">Fisioterapia esportiva</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Fisioterapia esportiva</span><span class="b-text">Tratamento de lesões do esporte e testes de força e controle antes de liberar o retorno aos treinos e jogos.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Fisioterapia esportiva</span><span class="b-text">Tratamento de lesões do esporte e testes de força e controle antes de liberar o retorno aos treinos e jogos.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
     <div class="flip" data-svc="Ventosaterapia">
       <button class="flip-in" type="button" aria-expanded="false">
         <span class="face front"><img src="assets/img/ventosa.jpg" alt="" loading="lazy"><span class="f-name">Ventosaterapia</span><span class="f-plus" aria-hidden="true">+</span></span>
-        <span class="face back frame"><span class="b-name">Ventosaterapia</span><span class="b-text">Recurso complementar para tensão e sobrecarga muscular, sempre dentro de um plano de tratamento.</span><span class="b-go">Agendar este cuidado</span></span>
+        <span class="face back"><span class="b-name">Ventosaterapia</span><span class="b-text">Recurso complementar para tensão e sobrecarga muscular, sempre dentro de um plano de tratamento.</span><span class="b-go">Agendar este cuidado</span></span>
       </button>
     </div>
-    <article class="box box--gold c-help">
+    <article class="c-help">
       <p class="help-t">Não sabe por onde começar?</p>
       <p class="help-s">A avaliação mostra o caminho. Você conta o que sente e nós montamos o plano.</p>
       <button class="btn btn-ink js-open-form" type="button">Quero ser avaliado</button>
@@ -145,7 +137,7 @@
     <h2>O estúdio</h2>
     <p>Quatro aparelhos clássicos do Pilates, usados com critério clínico. Escolha um para conhecer.</p>
   </header>
-  <div class="box box--ivory vitrine">
+  <div class="vitrine">
     <div class="v-list" role="tablist" aria-label="Aparelhos">
       <button role="tab" class="v-tab is-on" aria-selected="true" data-i="0">
         <svg viewBox="0 0 320 150" aria-hidden="true"><path d="M10 118h300M24 118v18M296 118v18M30 104h260M30 104v14M290 104v14M70 92h96v12H70zM74 86c0-8 8-10 12-10M100 86c0-8 8-10 12-10M260 104V60M252 60h16M180 98c8-10 16 10 24 0s16 10 24 0"/></svg>
@@ -176,12 +168,12 @@
 <!-- ============ PRIMEIRA VISITA: FORMATO STORIES ============ -->
 <section class="wrap sec" id="primeira-visita">
   <div class="bento bento--split">
-    <header class="box box--plain sv-head">
+    <header class="sv-head">
       <h2>Sua primeira visita</h2>
       <p>O que acontece desde o primeiro contato até a reavaliação. Avança sozinho, ou toque nas barras.</p>
-      <button class="btn btn-gold js-open-form" type="button">Agendar a primeira visita</button>
+      <button class="btn btn-ink js-open-form" type="button">Agendar a primeira visita</button>
     </header>
-    <article class="box box--dark frame story" aria-roledescription="sequência">
+    <article class="story" aria-roledescription="sequência">
       <div class="story-bars" role="tablist" aria-label="Etapas">
         <button role="tab" aria-label="Etapa 1"><i></i></button>
         <button role="tab" aria-label="Etapa 2"><i></i></button>
@@ -202,7 +194,7 @@
 
 <!-- ============ GESTANTES: RÉGUA DE TRIMESTRES ============ -->
 <section class="wrap sec" id="gestantes">
-  <div class="box box--ivory tri">
+  <div class="tri">
     <figure class="tri-img"><img src="assets/img/gestacao.jpg" alt="Gestante em perfil"></figure>
     <div class="tri-copy">
       <h2>Pilates na gestação</h2>
@@ -223,7 +215,7 @@
 
 <!-- ============ COMPARADOR ============ -->
 <section class="wrap sec" id="diferencas">
-  <div class="box box--dark frame compare">
+  <div class="compare">
     <header class="cmp-head">
       <h2>Pilates, RPG ou fisioterapia?</h2>
       <p>Muita gente chega com essa dúvida. Compare e, se ainda ficar em dúvida, a avaliação decide com você.</p>
@@ -265,22 +257,22 @@
     <h2>Dúvidas frequentes</h2>
   </header>
   <div class="faq">
-    <details class="box box--ivory"><summary>Nunca fiz Pilates. Posso começar com dor?</summary><p>Pode. A avaliação define se você começa pela fisioterapia, pelo Pilates ou pelos dois, e os exercícios se adaptam ao que o corpo aceita hoje.</p></details>
-    <details class="box box--ivory"><summary>Preciso de pedido médico?</summary><p>Para Pilates, não. Para pós-operatório, traga o relatório da cirurgia e as orientações do seu médico.</p></details>
-    <details class="box box--ivory"><summary>Gestantes podem fazer Pilates?</summary><p>Sim, com liberação do obstetra. Adaptamos posições e cargas a cada trimestre.</p></details>
-    <details class="box box--ivory"><summary>As aulas são individuais?</summary><p>As aulas acontecem em turmas reduzidas, para que o fisioterapeuta acompanhe cada aluno de perto. Pergunte na recepção sobre horários individuais.</p></details>
-    <details class="box box--ivory"><summary>Vocês atendem por convênio?</summary><p>Fale com a recepção pelo WhatsApp: explicamos as formas de pagamento e a documentação para pedir reembolso ao seu plano.</p></details>
-    <details class="box box--ivory"><summary>Quanto tempo até sentir diferença?</summary><p>Depende do caso, mas muitos alunos percebem mais disposição e menos dor nas primeiras semanas de aulas regulares. A reavaliação mostra a evolução.</p></details>
+    <details><summary>Nunca fiz Pilates. Posso começar com dor?</summary><p>Pode. A avaliação define se você começa pela fisioterapia, pelo Pilates ou pelos dois, e os exercícios se adaptam ao que o corpo aceita hoje.</p></details>
+    <details><summary>Preciso de pedido médico?</summary><p>Para Pilates, não. Para pós-operatório, traga o relatório da cirurgia e as orientações do seu médico.</p></details>
+    <details><summary>Gestantes podem fazer Pilates?</summary><p>Sim, com liberação do obstetra. Adaptamos posições e cargas a cada trimestre.</p></details>
+    <details><summary>As aulas são individuais?</summary><p>As aulas acontecem em turmas reduzidas, para que o fisioterapeuta acompanhe cada aluno de perto. Pergunte na recepção sobre horários individuais.</p></details>
+    <details><summary>Vocês atendem por convênio?</summary><p>Fale com a recepção pelo WhatsApp: explicamos as formas de pagamento e a documentação para pedir reembolso ao seu plano.</p></details>
+    <details><summary>Quanto tempo até sentir diferença?</summary><p>Depende do caso, mas muitos alunos percebem mais disposição e menos dor nas primeiras semanas de aulas regulares. A reavaliação mostra a evolução.</p></details>
   </div>
 </section>
 
-<!-- ============ CONTATO BENTO ============ -->
+<!-- ============ CONTATO ============ -->
 <section class="wrap sec" id="contato">
   <div class="bento bento--contact">
-    <div class="box box--img k-map">
+    <div class="k-map">
       <iframe title="Mapa da Santé Corps na Asa Norte" src="https://www.google.com/maps?q=Sant%C3%A9%20Corps%20Fisio%20e%20Pilates%20Asa%20Norte%20Bras%C3%ADlia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
-    <article class="box box--dark frame k-info">
+    <article class="k-info">
       <h2>Visite o estúdio</h2>
       <dl>
         <div><dt>Endereço</dt><dd>CLN 309, Loja 26<br>Asa Norte, Brasília, DF</dd></div>
@@ -288,7 +280,7 @@
         <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/santecorpsfisio/" target="_blank" rel="noopener">@santecorpsfisio</a></dd></div>
       </dl>
     </article>
-    <article class="box box--gold k-cta">
+    <article class="k-cta">
       <p class="k-cta-t">Sua avaliação começa com uma mensagem.</p>
       <button class="btn btn-ink js-open-form" type="button">Agendar pelo WhatsApp</button>
     </article>
@@ -298,7 +290,7 @@
 </main>
 
 <footer class="wrap foot">
-  <div class="box box--dark frame foot-box">
+  <div class="foot-in">
     <svg viewBox="0 0 230 50" class="brand-svg foot-logo" aria-hidden="true">
       <path d="M10 9c9 9 9 23 0 32M24 9c-9 9-9 23 0 32" class="brand-mark"/>
       <text x="36" y="28" class="brand-name">Santé Corps</text>
@@ -316,11 +308,11 @@
   <span>Chamar no WhatsApp</span>
 </button>
 
-<!-- ============ FORMULÁRIO EM CAIXAS ============ -->
+<!-- ============ FORMULÁRIO ============ -->
 <div class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="fTitle">
   <div class="modal-scrim" data-close></div>
   <div class="modal-box">
-    <aside class="m-side frame">
+    <aside class="m-side">
       <p class="m-side-t">Seu pedido</p>
       <ul class="sum">
         <li data-s="nome"><span>Nome</span><b>—</b></li>

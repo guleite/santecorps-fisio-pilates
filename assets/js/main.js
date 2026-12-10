@@ -14,6 +14,7 @@
   addEventListener('scroll', () => {
     const y = scrollY;
     bar.classList.toggle('is-hidden', y > 500 && y > lastY && !nav.classList.contains('is-open'));
+    bar.classList.toggle('is-scrolled', y > 20);
     lastY = y;
   }, { passive: true });
   const setNav = open => { nav.classList.toggle('is-open', open); burger.setAttribute('aria-expanded', open); };
@@ -21,7 +22,7 @@
   $$('a', nav).forEach(a => a.addEventListener('click', () => setNav(false)));
 
   /* ---------------- revelação das caixas ---------------- */
-  const heroBoxes = $$('.bento--hero > *');
+  const heroBoxes = $$('.hero > *');
   heroBoxes.forEach((b, i) => { b.classList.add('rv'); b.style.transitionDelay = (0.08 + i * 0.09) + 's'; });
   requestAnimationFrame(() => setTimeout(() => {
     document.body.classList.add('is-ready');
@@ -30,7 +31,7 @@
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-  $$('main .sec .box, main .sec .flip, main .sec .ig, .foot-box').forEach((b, i) => {
+  $$('.sec-head, .flip, .c-help, .v-list, .v-img, .v-copy, .sv-head, .story, .tri-img, .tri-copy, .cmp-head, .seg, .cmp-cell, .ig, .faq details, .k-map, .k-info, .k-cta, .foot-in').forEach((b, i) => {
     b.classList.add('rv');
     b.style.transitionDelay = ((i % 4) * 0.06) + 's';
     io.observe(b);
@@ -72,7 +73,7 @@
 
   /* ---------------- faixa de fotos do herói ---------------- */
   const stripImgs = $$('.strip img'), stripDots = $$('.strip-dots i'), stripCap = $('.strip-cap');
-  const STRIP_CAPS = ['Pilates em aparelhos', 'Reabilitação de ombro', 'Pilates gestante', 'RPG e postura'];
+  const STRIP_CAPS = ['Pilates em aparelhos', 'Turmas reduzidas', 'Reabilitação de ombro', 'Pilates gestante', 'RPG e postura'];
   let si = 0;
   setInterval(() => {
     stripImgs[si].classList.remove('on'); stripDots[si].classList.remove('on');
