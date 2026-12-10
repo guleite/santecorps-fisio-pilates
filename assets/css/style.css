@@ -188,6 +188,15 @@ p{margin:0}
 .story-n{font-size:13.5px;color:var(--ouro-escuro)}
 .story-t{font-size:1.6rem;margin-top:.5rem}
 .story-p{margin-top:.8rem;color:var(--suave)}
+.story-nav{display:flex;gap:10px;margin-top:1.8rem}
+.s-arrow{width:52px;height:52px;border-radius:12px;border:1px solid rgba(31,30,27,.3);display:grid;place-items:center;transition:background .3s var(--ease), border-color .3s, transform .3s var(--ease)}
+.s-arrow svg{width:22px;height:22px;fill:none;stroke:var(--carbono);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s, transform .35s var(--ease)}
+.s-prev svg{transform:rotate(180deg)}
+.s-arrow:hover{background:var(--carbono);border-color:var(--carbono)}
+.s-arrow:hover svg{stroke:var(--ouro-claro)}
+.s-next:hover svg{transform:translateX(3px)}
+.s-prev:hover svg{transform:rotate(180deg) translateX(3px)}
+.s-arrow:active{transform:scale(.94)}
 
 /* =========================================================
    GESTANTES — régua de trimestres
@@ -424,6 +433,7 @@ body.is-locked .wa-float{opacity:0;pointer-events:none}
   .sv-head .btn{align-self:center}
   .story-body{grid-template-columns:1fr;gap:20px}
   .story-img{aspect-ratio:4/3.4}
+  .story-nav{justify-content:center}
 
   .tri-intro{margin-left:auto;margin-right:auto}
   .tri-ticks span{font-size:18px}

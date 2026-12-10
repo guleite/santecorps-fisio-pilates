@@ -155,6 +155,12 @@
     }, 280);
   }
   bars.forEach((b, k) => b.addEventListener('click', () => setStory(k)));
+  $('.s-prev').addEventListener('click', () => setStory(st - 1));
+  $('.s-next').addEventListener('click', () => setStory(st + 1));
+  story.addEventListener('keydown', e => { if (e.key === 'ArrowRight') setStory(st + 1); if (e.key === 'ArrowLeft') setStory(st - 1); });
+  let tx = null;
+  story.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  story.addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) setStory(st + (dx < 0 ? 1 : -1)); tx = null; });
   story.addEventListener('mouseenter', () => { stPaused = true; stElapsed += performance.now() - stStart; });
   story.addEventListener('mouseleave', () => { stPaused = false; stStart = performance.now(); });
   new IntersectionObserver(es => { stVisible = es[0].isIntersecting; stStart = performance.now(); }, { threshold: 0.3 }).observe(story);
